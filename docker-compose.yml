@@ -1,0 +1,15 @@
+services:
+  velvetrot:
+    build: .
+    image: velvet-rot
+    container_name: velvet-rot
+    restart: unless-stopped
+    ports:
+      - "8139:8139"          # host:container — change the left side to use another host port
+    env_file:
+      - backend/.env         # ADMIN_PASSWORD (and optional DISCOGS_TOKEN) live here
+    volumes:
+      - velvet_data:/data    # SQLite DB persists here, outside the image
+
+volumes:
+  velvet_data:

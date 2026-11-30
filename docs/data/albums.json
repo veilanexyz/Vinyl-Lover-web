@@ -1,0 +1,48 @@
+[
+ {
+  "id": "id_seed1",
+  "title": "Disintegration",
+  "artist": "The Cure",
+  "year": "1989",
+  "tags": [
+   "goth",
+   "first press",
+   "blue vinyl"
+  ],
+  "story": "The one that started the whole shelf.",
+  "cover": null,
+  "photos": [],
+  "createdAt": 2,
+  "label": "",
+  "catalogNo": "",
+  "format": "",
+  "vinylColor": "",
+  "condition": "",
+  "acquired": "",
+  "rating": null,
+  "nowSpinning": false
+ },
+ {
+  "id": "id_seed2",
+  "title": "Cowboy Bebop OST",
+  "artist": "Seatbelts",
+  "year": "1998",
+  "tags": [
+   "jazz",
+   "ost",
+   "yellow"
+  ],
+  "story": "Birthday gift.",
+  "cover": null,
+  "photos": [],
+  "createdAt": 1,
+  "label": "",
+  "catalogNo": "",
+  "format": "",
+  "vinylColor": "",
+  "condition": "",
+  "acquired": "",
+  "rating": null,
+  "nowSpinning": false
+ }
+]

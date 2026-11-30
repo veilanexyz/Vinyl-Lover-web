@@ -1,0 +1,19 @@
+{
+ "intro": "Where it all gets played. Nothing audiophile-precious — just gear I love and the corner of the room it lives in. I update this whenever something changes.",
+ "items": [
+  {
+   "id": "id_g1",
+   "name": "Technics SL-1200",
+   "category": "turntable",
+   "note": "The workhorse. Heavy as a tombstone, will outlive me.",
+   "photo": null
+  },
+  {
+   "id": "id_g2",
+   "name": "the listening corner",
+   "category": "the space",
+   "note": "Candles, a bad posture chair, and a cat who hates the spin-up sound.",
+   "photo": null
+  }
+ ]
+}

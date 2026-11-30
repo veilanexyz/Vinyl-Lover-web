@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>velvet rot &middot; a vinyl diary</title>
+  <meta name="description" content="A personal vinyl collection, its stories, and the setup that plays it." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='48' fill='%23080808'/%3E%3Ccircle cx='50' cy='50' r='30' fill='none' stroke='%23c6ff4a' stroke-width='2'/%3E%3Ccircle cx='50' cy='50' r='8' fill='%23b3303f'/%3E%3C/svg%3E" />
+</head>
+<body>
+  <div class="grain" aria-hidden="true"></div>
+
+  <header class="site-head">
+    <a class="brand" href="#/collection">
+      <span class="brand-disc" aria-hidden="true">
+        <svg viewBox="0 0 100 100"><circle cx="50" cy="50" r="48"/><circle class="ring" cx="50" cy="50" r="34"/><circle class="ring" cx="50" cy="50" r="22"/><circle class="label" cx="50" cy="50" r="13"/><circle class="spindle" cx="50" cy="50" r="3"/></svg>
+      </span>
+      <span class="brand-text">
+        <span class="brand-name">velvet rot</span>
+        <span class="brand-sub">a vinyl diary</span>
+      </span>
+    </a>
+
+    <nav class="nav">
+      <a href="#/collection" data-nav="collection">collection</a>
+      <a href="#/setup" data-nav="setup">the setup</a>
+    </nav>
+
+    <div class="head-tools">
+      <button id="editToggle" class="ghost-btn ghost-btn--toggle" title="Toggle edit mode" aria-pressed="false">
+        <span class="edit-dot" aria-hidden="true"></span><span class="edit-label">edit</span>
+      </button>
+      <div class="menu">
+        <button id="menuBtn" class="ghost-btn" title="Backup, import &amp; about" aria-haspopup="true" aria-expanded="false">
+          <span class="menu-ico" aria-hidden="true">&#9776;</span><span class="menu-label">archive</span>
+        </button>
+        <div id="menuPop" class="menu-pop" hidden><!-- built by app.js based on login state --></div>
+      </div>
+    </div>
+  </header>
+
+  <main id="view" class="view"></main>
+
+  <footer class="site-foot">
+    <span>kept by hand &middot; spun with love</span>
+    <span class="foot-disc" aria-hidden="true">&#9210;</span>
+  </footer>
+
+  <!-- Modal host -->
+  <div id="modalHost" class="modal-host" hidden></div>
+
+  <!-- hidden import file input -->
+  <input type="file" id="importFile" accept="application/json" hidden />
+
+  <script>window.VR_STATIC = true;</script>
+  <script src="api.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

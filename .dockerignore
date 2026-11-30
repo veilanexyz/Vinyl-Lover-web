@@ -1,0 +1,15 @@
+# keep the image clean and the admin password out of it
+**/.venv
+**/__pycache__
+**/*.pyc
+**/*.db
+**/*.db-wal
+**/*.db-shm
+backend/.env
+.git
+.claude
+app
+ src
+docker-compose.yml
+README.md
+*.md

@@ -1,0 +1,37 @@
+# --- secrets ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# --- local database (your working copy lives here; the public site is built into docs/) ---
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+backups/
+velvet-rot-backup-*.json
+
+# --- python ---
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# --- editor / tool / os junk ---
+.claude/
+.cursor/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+
+# --- old server deploy guide (public site is static now) ---
+backend/DEPLOY.md
+
+# --- empty leftovers ---
+app/
+" src/"
