@@ -90,13 +90,70 @@
   }
 
   // ---------- views ----------
+  // ---------- vinyl colour ----------
+  // Turns free text like "red", "синий", "red/black splatter", "#ff66aa marble",
+  // "clear", "picture disc" into a background for the disc that slides out of the sleeve.
+  const VINYL_COLORS = {
+    black: "#111114", "чёрный": "#111114", "черный": "#111114",
+    red: "#c0182b", "красный": "#c0182b", burgundy: "#6d0f1f", "бордовый": "#6d0f1f",
+    blood: "#8a0f1c", oxblood: "#5a0d16",
+    orange: "#f07a1a", "оранжевый": "#f07a1a",
+    yellow: "#f2c230", "жёлтый": "#f2c230", "желтый": "#f2c230",
+    gold: "#d4a73a", "золотой": "#d4a73a", "золотистый": "#d4a73a",
+    cream: "#efe3c4", "кремовый": "#efe3c4", bone: "#e8dfcc",
+    green: "#1f9d55", "зелёный": "#1f9d55", "зеленый": "#1f9d55",
+    lime: "#b6f23a", "салатовый": "#b6f23a", mint: "#9fe8c8", "мятный": "#9fe8c8",
+    teal: "#139a9a", turquoise: "#21c7b8", "бирюзовый": "#21c7b8",
+    blue: "#1d4fd6", "синий": "#1d4fd6", navy: "#14245c",
+    "light-blue": "#6cb8ff", "голубой": "#6cb8ff", sky: "#8fcfff",
+    purple: "#7b3fd1", violet: "#7b3fd1", "фиолетовый": "#7b3fd1", lilac: "#c3a3ef", "сиреневый": "#c3a3ef",
+    "лавандовый": "#b9a6e8", lavender: "#b9a6e8",
+    pink: "#ff6fae", "розовый": "#ff6fae", magenta: "#e0218a", "малиновый": "#c2185b",
+    white: "#efece6", "белый": "#efece6",
+    silver: "#b9bcc4", "серебряный": "#b9bcc4", grey: "#7d7f86", gray: "#7d7f86", "серый": "#7d7f86",
+    brown: "#7a4a24", "коричневый": "#7a4a24",
+    clear: "rgba(225,235,245,.28)", transparent: "rgba(225,235,245,.28)",
+    "прозрачный": "rgba(225,235,245,.28)",
+  };
+  function vinylBackground(raw, coverId) {
+    const txt = String(raw || "").toLowerCase().replace(/ё/g, "ё");
+    if (!txt.trim()) return "";
+    if (/picture|пикч|пикчер|картин/.test(txt) && coverId) return `center / cover no-repeat url("${imgUrl(coverId)}")`;
+    const norm = txt.replace(/light\s+blue|светло[\s-]?голуб\S*/g, "light-blue");
+    const cols = [];
+    const re = /#[0-9a-f]{3,8}\b|[a-zа-яё-]+/g;
+    let m;
+    while ((m = re.exec(norm))) {
+      const w = m[0];
+      if (w[0] === "#") cols.push(w);
+      else if (VINYL_COLORS[w]) cols.push(VINYL_COLORS[w]);
+      else { const k = Object.keys(VINYL_COLORS).find((n) => n.length > 3 && w.startsWith(n.slice(0, -2))); if (k) cols.push(VINYL_COLORS[k]); }
+    }
+    if (!cols.length) return "";
+    const [a, b = a, c = b] = cols;
+    if (/splatter|сплэт|сплат|брызг|клякс/.test(norm)) {
+      // fixed pseudo-random spots spread over the whole disc (incl. the edge that peeks out)
+      const spots = [[22,30,5],[64,20,3],[78,62,6],[34,76,4],[52,12,2.5],[16,56,3],[86,36,4],[90,74,3],
+                     [70,86,4],[82,14,2.5],[44,48,3],[94,52,2.5],[60,70,3],[28,90,2.5],[74,42,2]];
+      return spots.map(([x, y, r], i) => `radial-gradient(circle at ${x}% ${y}%, ${i % 2 ? c : b} 0 ${r}%, transparent ${r + 1}%)`).join(", ") + `, ${a}`;
+    }
+    if (/marble|мрамор|swirl|развод/.test(norm))
+      return `conic-gradient(from 20deg, ${a}, ${b} 18%, ${a} 34%, ${c} 52%, ${a} 68%, ${b} 84%, ${a})`;
+    if (cols.length === 1) return a;
+    // several colours: split the disc (half/half, or thirds)
+    const step = 100 / cols.length;
+    return `conic-gradient(${cols.map((x, i) => `${x} ${i * step}% ${(i + 1) * step}%`).join(", ")})`;
+  }
+
   function coverMarkup(album) {
     const fb = `<div class="cover-fallback"><span class="ff-disc">&#9210;</span><span>${esc(album.title || "untitled")}</span></div>`;
     const img = album.cover
       ? `<img class="cover" src="${imgUrl(album.cover)}" alt="${esc(album.title)} cover" onerror="this.remove()" />`
       : "";
     const spin = album.nowSpinning ? `<div class="spin-badge" title="now spinning"><span class="spin-dot"></span>now spinning</div>` : "";
-    return `<div class="sleeve"><div class="vinyl"></div>${fb}${img}${spin}</div>`;
+    const vbg = vinylBackground(album.vinylColor, album.cover);
+    const vinyl = vbg ? `<div class="vinyl tinted" style='--vbg:${vbg.replace(/'/g, "&#39;").replace(/\s+/g, " ")}'></div>` : `<div class="vinyl"></div>`;
+    return `<div class="sleeve${vbg ? " has-color" : ""}">${vinyl}${fb}${img}${spin}</div>`;
   }
 
   const ratingStars = (n) => !n ? "" :
@@ -183,7 +240,7 @@
             if (!specs.length && !a.rating) return "";
             return `<div class="section-label">details</div><dl class="detail-specs">
               ${a.rating ? `<div><dt>rating</dt><dd>${ratingStars(a.rating)}</dd></div>` : ""}
-              ${specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join("")}
+              ${specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${k === "colour" && vinylBackground(v, a.cover) ? `<span class="swatch" style='background:${vinylBackground(v, a.cover).replace(/'/g, "&#39;")}'></span>` : ""}${esc(v)}</dd></div>`).join("")}
             </dl>`;
           })()}
           ${(a.photos && a.photos.length) ? `

@@ -221,6 +221,18 @@ body.editing #editToggle .edit-dot { background: #0a0a0a; box-shadow: none; anim
   content: ""; position: absolute; inset: 38%; border-radius: 50%;
   background: var(--blood); box-shadow: 0 0 0 2px #0b0b0d;
 }
+/* coloured vinyl: colour from --vbg, grooves + sheen drawn on top */
+.sleeve .vinyl.tinted { background: var(--vbg); }
+.sleeve .vinyl.tinted::before {
+  content: ""; position: absolute; inset: 0; border-radius: 50%; pointer-events: none;
+  background:
+    radial-gradient(circle at 34% 28%, rgba(255,255,255,.22), transparent 46%),
+    repeating-radial-gradient(circle at 50% 50%, rgba(0,0,0,.16) 0 1px, transparent 1px 3px);
+}
+.detail-cover .sleeve.has-color .vinyl { transform: translateX(14%) rotate(14deg); }
+@media (max-width: 760px) { .detail-cover .sleeve.has-color .vinyl { transform: translateX(8%) rotate(8deg); } }
+.swatch { display: inline-block; width: 14px; height: 14px; border-radius: 50%; margin-right: 8px;
+  vertical-align: -2px; box-shadow: 0 0 0 1px rgba(255,255,255,.25); background-size: cover; }
 .card:hover .sleeve { transform: translateY(-4px); }
 .card:hover .vinyl { transform: translateX(34%) rotate(22deg); }
 
