@@ -243,6 +243,9 @@
               ${specs.map(([k, v]) => `<div><dt>${k}</dt><dd>${k === "colour" && vinylBackground(v, a.cover) ? `<span class="swatch" style='background:${vinylBackground(v, a.cover).replace(/'/g, "&#39;")}'></span>` : ""}${esc(v)}</dd></div>`).join("")}
             </dl>`;
           })()}
+          ${(a.tracks && a.tracks.length) ? `
+            <div class="section-label">tracklist · ${a.tracks.length}</div>
+            <ol class="tracklist">${a.tracks.map((t) => `<li>${esc(t)}</li>`).join("")}</ol>` : ""}
           ${(a.photos && a.photos.length) ? `
             <div class="section-label">photographs</div>
             <div class="gallery">${a.photos.map((p) => `
@@ -347,7 +350,7 @@
     const isEdit = !!album;
     const a = album || {
       title: "", artist: "", year: "", tags: [], story: "", cover: null, photos: [],
-      label: "", catalogNo: "", format: "", vinylColor: "", condition: "", acquired: "",
+      label: "", catalogNo: "", format: "", vinylColor: "", condition: "", acquired: "", tracks: [],
       rating: null, nowSpinning: false,
     };
 
@@ -398,6 +401,10 @@
           </div>
         </div>
         <div class="field"><label>acquired</label><input id="f-acq" type="text" value="${esc(a.acquired)}" placeholder="where &amp; when you got it, price…" /></div>
+
+        <div class="field"><label>tracklist <span style="text-transform:none">(one song per line)</span></label>
+          <textarea id="f-tracks" rows="6" placeholder="Smells Like Teen Spirit&#10;In Bloom&#10;Come as You Are">${esc((a.tracks || []).join("\n"))}</textarea>
+        </div>
 
         <div class="section-divider">story &amp; photos</div>
         <div class="field"><label>your story</label>
@@ -502,6 +509,7 @@
           acquired: $("#f-acq").value.trim(),
           rating: ratingVal || null,
           nowSpinning: $("#f-spin").checked,
+          tracks: $("#f-tracks").value.split("\n").map((t) => t.trim()).filter(Boolean),
         };
 
         const prev = albums.slice();

@@ -91,6 +91,7 @@ def init_db():
 ALBUM_EXTRA_COLUMNS = {
     "label": "TEXT", "catalog_no": "TEXT", "format": "TEXT", "vinyl_color": "TEXT",
     "condition": "TEXT", "acquired": "TEXT", "rating": "INTEGER", "now_spinning": "INTEGER",
+    "tracks": "TEXT",
 }
 
 
@@ -178,6 +179,7 @@ class Album(BaseModel):
     acquired: str = ""
     rating: Optional[int] = None
     nowSpinning: bool = False
+    tracks: List[str] = []
 
 
 class AlbumsPayload(BaseModel):
@@ -277,13 +279,14 @@ def _album_row_to_dict(r) -> dict:
         "format": g("format") or "", "vinylColor": g("vinyl_color") or "",
         "condition": g("condition") or "", "acquired": g("acquired") or "",
         "rating": g("rating"), "nowSpinning": bool(g("now_spinning")),
+        "tracks": json.loads(g("tracks") or "[]"),
     }
 
 
 _ALBUM_INSERT_SQL = (
     "INSERT INTO albums (id,title,artist,year,tags,story,cover,photos,created_at,position,"
-    "label,catalog_no,format,vinyl_color,condition,acquired,rating,now_spinning)"
-    " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)"
+    "label,catalog_no,format,vinyl_color,condition,acquired,rating,now_spinning,tracks)"
+    " VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)"
 )
 
 
@@ -293,7 +296,7 @@ def _album_insert_values(a: "Album", position: int) -> tuple:
         json.dumps(a.tags), a.story, a.cover, json.dumps(a.photos),
         a.createdAt or int(time.time() * 1000), position,
         a.label, a.catalogNo, a.format, a.vinylColor, a.condition, a.acquired,
-        a.rating, 1 if a.nowSpinning else 0,
+        a.rating, 1 if a.nowSpinning else 0, json.dumps(a.tracks, ensure_ascii=False),
     )
 
 

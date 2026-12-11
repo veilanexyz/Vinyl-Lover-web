@@ -40,6 +40,7 @@ def album_dict(r) -> dict:
         "format": g("format") or "", "vinylColor": g("vinyl_color") or "",
         "condition": g("condition") or "", "acquired": g("acquired") or "",
         "rating": g("rating"), "nowSpinning": bool(g("now_spinning")),
+        "tracks": json.loads(g("tracks") or "[]"),
     }
 
 

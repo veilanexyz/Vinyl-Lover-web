@@ -19,7 +19,24 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Around the World",
+   "Parallel Universe",
+   "Scar Tissue",
+   "Otherside",
+   "Get on Top",
+   "Californication",
+   "Easily",
+   "Porcelain",
+   "Emit Remmus",
+   "I Like Dirt",
+   "This Velvet Glove",
+   "Savior",
+   "Purple Stain",
+   "Right on Time",
+   "Road Trippin'"
+  ]
  },
  {
   "id": "id_932ef0d233",
@@ -41,7 +58,22 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Hollywood",
+   "Salvation",
+   "When You're Gone",
+   "Free to Decide",
+   "War Child",
+   "Forever Yellow Skies",
+   "The Rebels",
+   "I Just Shot John Lennon",
+   "Electric Blue",
+   "I'm Still Remembering",
+   "Will You Remember?",
+   "Joe",
+   "Bosnia"
+  ]
  },
  {
   "id": "id_3ca0a899ad",
@@ -63,7 +95,17 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Battery",
+   "Master of Puppets",
+   "The Thing That Should Not Be",
+   "Welcome Home (Sanitarium)",
+   "Disposable Heroes",
+   "Leper Messiah",
+   "Orion",
+   "Damage, Inc."
+  ]
  },
  {
   "id": "id_779d746749",
@@ -84,7 +126,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_59d27cc8c1",
@@ -106,7 +149,24 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Prison Song",
+   "Needles",
+   "Deer Dance",
+   "Jet Pilot",
+   "X",
+   "Chop Suey!",
+   "Bounce",
+   "Forest",
+   "ATWA",
+   "Science",
+   "Shimmy",
+   "Toxicity",
+   "Psycho",
+   "Aerials",
+   "Der Voghormia"
+  ]
  },
  {
   "id": "id_bc47422e41",
@@ -128,7 +188,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_f0192b8851",
@@ -150,7 +211,11 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "А. Скрябин — Поэма экстаза, соч. 54",
+   "С. Рахманинов — Остров мёртвых, симфоническая поэма, соч. 29"
+  ]
  },
  {
   "id": "id_b9149ed6c5",
@@ -172,7 +237,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_10c5a43357",
@@ -194,7 +260,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_51a0722d5d",
@@ -217,7 +284,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_06268f95d1",
@@ -239,7 +307,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_88c33be321",
@@ -261,7 +330,17 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Hole in the Sky",
+   "Don't Start (Too Late)",
+   "Symptom of the Universe",
+   "Megalomania",
+   "The Thrill of It All",
+   "Supertzar",
+   "Am I Going Insane (Radio)",
+   "The Writ"
+  ]
  },
  {
   "id": "id_fa4acdc075",
@@ -283,7 +362,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_1d91917c37",
@@ -304,7 +384,23 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "I'll Be Around — The Spinners",
+   "Good Thing Gone — Elle King",
+   "Harvest Moon — Cassandra Wilson",
+   "Until You Came into My Life — Ann Peebles",
+   "The Fade Out Line — Phoebe Killdeer & The Short Straws",
+   "Great Big Bundle of Love — Brenton Wood",
+   "Let Love Stand a Chance — Charles Bradley feat. Menahan Street Band",
+   "Baby — Donnie & Joe Emerson",
+   "Dreams — POP ETC",
+   "That Was Yesterday — Leon Bridges",
+   "Why Can't We Live Together — Jim James",
+   "Have You Ever Seen the Rain — Willie Nelson feat. Paula Nelson",
+   "Piece of My Heart — Christina Vierra & The Ryan Rehm Band",
+   "Shake Sugaree — Elizabeth Cotten & Brenda Evans"
+  ]
  },
  {
   "id": "id_ce6fcb653e",
@@ -325,7 +421,19 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "K.",
+   "Each Time You Fall in Love",
+   "Sunsetz",
+   "Apocalypse",
+   "Flash",
+   "Sweet",
+   "Opera House",
+   "Truly",
+   "John Wayne",
+   "Young & Dumb"
+  ]
  },
  {
   "id": "id_873d98397e",
@@ -347,7 +455,20 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Sweet Tooth",
+   "For You",
+   "Telescope",
+   "Feb 14",
+   "Pyjama Pants",
+   "Trying",
+   "Things That Make It Warm",
+   "Snail (with Chloe Moriondo)",
+   "Wishing Well (with Drew Monson)",
+   "I Miss My Mum",
+   "Empty Bed"
+  ]
  },
  {
   "id": "id_332c2b7c27",
@@ -369,7 +490,33 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Snare Liftoff — Justin Hurwitz",
+   "Overture — Justin Hurwitz",
+   "Too Hip to Retire — Tim Simonec",
+   "Whiplash — Hank Levy",
+   "Fletcher's Song in Club — Justin Hurwitz",
+   "Caravan — Duke Ellington, Juan Tizol",
+   "What's Your Name — Justin Hurwitz",
+   "Practicing — Justin Hurwitz",
+   "Invited — Justin Hurwitz",
+   "Call from Dad — Justin Hurwitz",
+   "Accident — Justin Hurwitz",
+   "Hug from Dad — Justin Hurwitz",
+   "Drum & Drone — Justin Hurwitz",
+   "Carnegie — Justin Hurwitz",
+   "Ryan / Breakup — Justin Hurwitz",
+   "Drum Battle — Justin Hurwitz",
+   "Dismissed — Justin Hurwitz",
+   "Good Job — Justin Hurwitz",
+   "Intoit — Stan Getz",
+   "No Two Words — Nicholas Britell",
+   "When I Wake — Justin Hurwitz",
+   "Casey's Song — Justin Hurwitz",
+   "Upswingin' — Justin Hurwitz",
+   "Rehearsal Medley — Justin Hurwitz"
+  ]
  },
  {
   "id": "id_77c4a22fcf",
@@ -391,7 +538,23 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Lust for Life — Iggy Pop",
+   "Deep Blue Day — Brian Eno",
+   "Trainspotting — Primal Scream",
+   "Atomic — Sleeper",
+   "Temptation — New Order",
+   "Nightclubbing — Iggy Pop",
+   "Sing — Blur",
+   "Perfect Day — Lou Reed",
+   "Mile End — Pulp",
+   "For What You Dream Of (Full On Renaissance Mix) — Bedrock feat. KYO",
+   "2:1 — Elastica",
+   "A Final Hit — Leftfield",
+   "Born Slippy .NUXX — Underworld",
+   "Closet Romantic — Damon Albarn"
+  ]
  },
  {
   "id": "id_3c734564cd",
@@ -412,7 +575,21 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Papercut",
+   "One Step Closer",
+   "With You",
+   "Points of Authority",
+   "Crawling",
+   "Runaway",
+   "By Myself",
+   "In the End",
+   "A Place for My Head",
+   "Forgotten",
+   "Cure for the Itch",
+   "Pushing Me Away"
+  ]
  },
  {
   "id": "id_1258b2cd98",
@@ -434,7 +611,21 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Intro",
+   "Sacrifice de poulets — Ministère A.M.E.R.",
+   "Le vent tourne — Sens Unik",
+   "La 25ème image — IAM & Daddy Nuttea",
+   "Dealer pour survivre — Expression Direkt",
+   "C'est la même histoire (C'est asmeuk) — Sté Strausz",
+   "Requiem — La Cliqua",
+   "Comme dans un film — MC Solaar",
+   "Le vague à l'arme — FFF",
+   "Sors avec ton gun — Raggasonic",
+   "Bons baisers du poste — Les Sages Poètes de la Rue",
+   "L'État assassine — Assassin"
+  ]
  },
  {
   "id": "id_23bc95197b",
@@ -456,7 +647,23 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Lost",
+   "Fighting Myself",
+   "More the Victim",
+   "Massive",
+   "Healing Foot",
+   "A6 (Meteora|20 Demo)",
+   "Cuidado (Lying from You Demo)",
+   "Husky (Hit the Floor Demo)",
+   "Interrogation (Easier to Run Demo)",
+   "Faint (Meteora|20 Demo)",
+   "Plaster 2 (Figure.09 Demo)",
+   "Shifter (From the Inside Demo)",
+   "Wesside",
+   "Resolution"
+  ]
  },
  {
   "id": "id_c0948ea1ce",
@@ -477,7 +684,8 @@
   "condition": "",
   "acquired": "metal fest 2025",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_361e660456",
@@ -498,7 +706,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_9396957363",
@@ -519,7 +728,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_7512606ebe",
@@ -540,7 +750,20 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Deutschland",
+   "Radio",
+   "Zeig dich",
+   "Ausländer",
+   "Sex",
+   "Puppe",
+   "Was ich liebe",
+   "Diamant",
+   "Weit weg",
+   "Tattoo",
+   "Hallomann"
+  ]
  },
  {
   "id": "id_6cf5539d1f",
@@ -561,7 +784,21 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Enter Sandman",
+   "Sad but True",
+   "Holier than Thou",
+   "The Unforgiven",
+   "Wherever I May Roam",
+   "Don't Tread on Me",
+   "Through the Never",
+   "Nothing Else Matters",
+   "Of Wolf and Man",
+   "The God That Failed",
+   "My Friend of Misery",
+   "The Struggle Within"
+  ]
  },
  {
   "id": "id_16cddb4bf6",
@@ -583,7 +820,26 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Born to Touch Your Feelings",
+   "Still Loving You",
+   "Wind of Change",
+   "Always Somewhere",
+   "Send Me an Angel",
+   "Holiday",
+   "Eye of the Storm",
+   "When the Smoke Is Going Down",
+   "Lonely Nights",
+   "Gypsy Life",
+   "House of Cards",
+   "The Best Is Yet to Come",
+   "When You Came into My Life",
+   "Lady Starlight",
+   "Follow Your Heart",
+   "Melrose Avenue",
+   "Always Be with You"
+  ]
  },
  {
   "id": "id_a8c19a6300",
@@ -605,7 +861,20 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Going Under",
+   "Bring Me to Life",
+   "Everybody's Fool",
+   "My Immortal",
+   "Haunted",
+   "Tourniquet",
+   "Imaginary",
+   "Taking Over Me",
+   "Hello",
+   "My Last Breath",
+   "Whisper"
+  ]
  },
  {
   "id": "id_61ae2393ff",
@@ -627,7 +896,22 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Helena",
+   "Give 'Em Hell, Kid",
+   "To the End",
+   "You Know What They Do to Guys Like Us in Prison",
+   "I'm Not Okay (I Promise)",
+   "The Ghost of You",
+   "The Jetset Life Is Gonna Kill You",
+   "Interlude",
+   "Thank You for the Venom",
+   "Hang 'Em High",
+   "It's Not a Fashion Statement, It's a Fucking Deathwish",
+   "Cemetery Drive",
+   "I Never Told You What I Do for a Living"
+  ]
  },
  {
   "id": "id_62b829b4e9",
@@ -648,7 +932,21 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Smells Like Teen Spirit",
+   "In Bloom",
+   "Come as You Are",
+   "Breed",
+   "Lithium",
+   "Polly",
+   "Territorial Pissings",
+   "Drain You",
+   "Lounge Act",
+   "Stay Away",
+   "On a Plain",
+   "Something in the Way"
+  ]
  },
  {
   "id": "id_c5396838a2",
@@ -669,7 +967,22 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Foreword",
+   "Don't Stay",
+   "Somewhere I Belong",
+   "Lying from You",
+   "Hit the Floor",
+   "Easier to Run",
+   "Faint",
+   "Figure.09",
+   "Breaking the Habit",
+   "From the Inside",
+   "Nobody's Listening",
+   "Session",
+   "Numb"
+  ]
  },
  {
   "id": "id_dd0acb47fa",
@@ -690,7 +1003,23 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Intro",
+   "Apocalypse Please",
+   "Time Is Running Out",
+   "Sing for Absolution",
+   "Stockholm Syndrome",
+   "Falling Away with You",
+   "Interlude",
+   "Hysteria",
+   "Blackout",
+   "Butterflies and Hurricanes",
+   "The Small Print",
+   "Endlessly",
+   "Thoughts of a Dying Atheist",
+   "Ruled by Secrecy"
+  ]
  },
  {
   "id": "id_1f7991b1b6",
@@ -711,7 +1040,20 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Humility (feat. George Benson)",
+   "Tranz",
+   "Hollywood (feat. Snoop Dogg & Jamie Principle)",
+   "Kansas",
+   "Sorcererz",
+   "Idaho",
+   "Lake Zurich",
+   "Magic City",
+   "Fire Flies",
+   "One Percent",
+   "Souk Eye"
+  ]
  },
  {
   "id": "id_da6ac3386c",
@@ -733,7 +1075,29 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Intro: I Switched My Robot Off",
+   "Ascension (feat. Vince Staples)",
+   "Strobelite (feat. Peven Everett)",
+   "Saturnz Barz (feat. Popcaan)",
+   "Momentz (feat. De La Soul)",
+   "Interlude: The Non-Conformist Oath",
+   "Submission (feat. Danny Brown & Kelela)",
+   "Charger (feat. Grace Jones)",
+   "Interlude: Elevator Going Up",
+   "Andromeda (feat. D.R.A.M.)",
+   "Busted and Blue",
+   "Interlude: Talk Radio",
+   "Carnival (feat. Anthony Hamilton)",
+   "Let Me Out (feat. Mavis Staples & Pusha T)",
+   "Interlude: Penthouse",
+   "Sex Murder Party (feat. Jamie Principle & Zebra Katz)",
+   "She's My Collar (feat. Kali Uchis)",
+   "Interlude: The Elephant",
+   "Hallelujah Money (feat. Benjamin Clementine)",
+   "We Got the Power (feat. Jehnny Beth)"
+  ]
  },
  {
   "id": "id_5762b6275b",
@@ -755,7 +1119,19 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "The Blue Sky of the Adriatic Sea",
+   "The Age of Adventurous Pilots",
+   "Crimson Wings",
+   "The Savoia in the Clouds",
+   "Piccolo S.P.A.",
+   "Playing War",
+   "Flying Boat \"Dabohaze\"",
+   "Hotel Adriano's Window",
+   "Global Terror",
+   "The Theme of Marco and Gina"
+  ]
  },
  {
   "id": "id_a80e361b52",
@@ -777,7 +1153,47 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "A Day in the Bebop",
+   "Kickin' Colt",
+   "A Hole to the Universe",
+   "What Planet Is This??",
+   "Twilight",
+   "Weekend Ana",
+   "Julia's Song",
+   "The Adventures of Losers",
+   "Rouge",
+   "Sleuthing Two",
+   "Suit and Tie",
+   "Funky Stuff",
+   "Faye's Sky Fall",
+   "Time",
+   "IKA Pod",
+   "Net Rush",
+   "Headphone",
+   "Ein",
+   "Waltz in High Socks",
+   "Beans Be",
+   "Tank!",
+   "Cat Attack Part 1",
+   "Dedicated to Sergio",
+   "Woodcock",
+   "Rooftop Kung Fu",
+   "Milky Cheat",
+   "My Bean at 5",
+   "Blood Brothers",
+   "Sad End Fad",
+   "Muddy Road",
+   "Lord of the Empty",
+   "Sushi Truck",
+   "Into Noir",
+   "The End of Friendship",
+   "The Fate of Three",
+   "Earthland Entrance",
+   "El Rey Bar",
+   "Hello to ya Blues"
+  ]
  },
  {
   "id": "id_58e8213f1f",
@@ -799,7 +1215,24 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "The Cruel Angel's Thesis",
+   "Fly Me to the Moon (Yoko Takahashi Acid Bossa Version)",
+   "Soul's Refrain",
+   "THANATOS -IF I CAN'T BE YOURS-",
+   "Komm, süsser Tod (M-10 Director's Edit Version)",
+   "Kyou no Hi wa Sayounara",
+   "Tsubasa wo Kudasai",
+   "Fly Me to the Moon (2020 Version)",
+   "Kokoro yo Genshi ni Modore 2020",
+   "Mugen Houyou",
+   "Shiawase wa Tsumi no Nioi",
+   "Come Sweet Death, Second Impact",
+   "Dilemmatic Triangle Opera",
+   "The Image of Black Me",
+   "Dilemmatic Triangle Opera (Ayanami Version)"
+  ]
  },
  {
   "id": "id_e72035a50d",
@@ -821,7 +1254,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_f6f6e3a6c8",
@@ -843,7 +1277,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_e13f50eac0",
@@ -865,7 +1300,47 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Autumn in New York — Frank Sinatra",
+   "It's Been a Long, Long Time — Bing Crosby",
+   "Mona Lisa — Nat King Cole",
+   "Lullaby of Broadway — Doris Day",
+   "Rags to Riches — Tony Bennett",
+   "Somebody Loves Me — The Four Lads",
+   "I'm Making Believe — Ella Fitzgerald",
+   "Glow Worm — The Mills Brothers",
+   "That's Amore — Dean Martin",
+   "Lover Man — Billie Holiday",
+   "Blue Skies — Benny Goodman",
+   "Come Rain or Come Shine — Margaret Whiting",
+   "You'll Never Know — Dick Haymes",
+   "Nature Boy — Sarah Vaughan",
+   "One for My Baby — Johnny Mercer",
+   "Golden Earrings — Peggy Lee",
+   "You Are Too Beautiful — Bob Eberly",
+   "Manhattan Serenade — Harry James",
+   "My Truly, Truly Fair — Guy Mitchell",
+   "Can Anyone Explain? — Louis Armstrong & Ella Fitzgerald",
+   "All of Me — Johnnie Ray",
+   "Address Unknown — The Ink Spots",
+   "Candy — Jo Stafford, Johnny Mercer & The Pied Pipers",
+   "Vaya con Dios — Les Paul & Mary Ford",
+   "Don't Let the Stars Get in Your Eyes — Perry Como",
+   "I Can Dream, Can't I? — The Andrews Sisters",
+   "Skyliner — Charlie Barnet",
+   "Dream — The Pied Pipers",
+   "Harbor Lights — The Platters",
+   "Cross Your Heart — Mel Tormé",
+   "What a Difference a Day Makes — Dinah Washington",
+   "It's Just a Matter of Time — Brook Benton",
+   "It's Magic — Gordon MacRae",
+   "Laura — Sammy Davis Jr.",
+   "Half as Much — Rosemary Clooney",
+   "Mélodie d'amour — The Ames Brothers",
+   "(I Love You) For Sentimental Reasons — The King Cole Trio",
+   "You'll Never Walk Alone — Judy Garland"
+  ]
  },
  {
   "id": "id_2717a85b4e",
@@ -886,7 +1361,21 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Sever",
+   "Frozen",
+   "Silhouette of a Dancer",
+   "No Compliance",
+   "See Me in Shadow",
+   "Shattered",
+   "The Gathering",
+   "Daylight Lucidity",
+   "Sleepwalkers Dream",
+   "A Day for Ghosts",
+   "Pristine",
+   "(Deep) Frozen"
+  ]
  },
  {
   "id": "id_7a153a3522",
@@ -905,7 +1394,8 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": []
  },
  {
   "id": "id_b4c64905cb",
@@ -927,6 +1417,15 @@
   "condition": "",
   "acquired": "",
   "rating": null,
-  "nowSpinning": false
+  "nowSpinning": false,
+  "tracks": [
+   "Песня иммигрантов (Immigrant Song)",
+   "Виселица (Gallows Pole)",
+   "С тех пор, как я тебя люблю (Since I've Been Loving You)",
+   "Чёрный пёс (Black Dog)",
+   "Когда рухнет плотина (When the Levee Breaks)",
+   "Рок-н-ролл (Rock and Roll)",
+   "Лестница на небеса (Stairway to Heaven)"
+  ]
  }
 ]

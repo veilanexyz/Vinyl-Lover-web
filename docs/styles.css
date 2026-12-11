@@ -534,3 +534,13 @@ body:not(.editing) .only-edit { display: none !important; }
 @media (prefers-reduced-motion: reduce) {
   * { animation-duration: .001s !important; transition-duration: .001s !important; }
 }
+
+/* ---------- tracklist ---------- */
+.tracklist { list-style: none; counter-reset: trk; margin: 14px 0 0; padding: 0;
+  columns: 2 260px; column-gap: 32px; }
+.tracklist li { counter-increment: trk; break-inside: avoid; display: flex; gap: 14px; align-items: baseline;
+  padding: 7px 0; border-bottom: 1px solid var(--line); color: var(--ink-soft); font-size: 15px; line-height: 1.4; }
+.tracklist li::before { content: counter(trk, decimal-leading-zero); font-family: var(--mono); font-size: 11px;
+  letter-spacing: 1px; color: var(--ink-dim); min-width: 20px; }
+.tracklist li:hover { color: var(--ink); }
+.tracklist li:hover::before { color: var(--acid); }
